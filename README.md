@@ -1,6 +1,5 @@
-# K-POP Runway Rhythm Stage (Eclipse Web Project)
+# Runway Rhythm Stage (Eclipse Web Project)
 
-9:16 手機直向延伸花道節奏遊戲與舞台走位同步原型（可切換桌機寬景劇院模式）。
 
 ## 匯入 Eclipse 步驟
 1. 將 `kpop-rhythm-stage-eclipse.zip` 解壓縮到你的工作區外或任意資料夾（或直接在匯入時選 Archive file）。
